@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=La+Belle+Aurore&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="animations.css?v=2">
 </head>
 <body>
 
@@ -97,15 +97,7 @@
           <div class="gallery-stats">
             <div class="gallery-stat">
               <strong>19</strong>
-              <span>Total Works</span>
-            </div>
-            <div class="gallery-stat">
-              <strong>08</strong>
-              <span>Named Works</span>
-            </div>
-            <div class="gallery-stat">
-              <strong>11</strong>
-              <span>Portraits</span>
+              <span>Handcrafted Works</span>
             </div>
           </div>
         </div>
@@ -125,39 +117,10 @@
       </div>
     </section>
 
-    <!-- ==================== STICKY FILTER BAR ==================== -->
-    <div class="filter-bar-wrap">
-      <div class="container filter-bar">
-        <div class="filter-pills" role="group" aria-label="Filter gallery">
-          <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Works (19)</button>
-          <button type="button" class="filter-pill" data-filter="named" aria-pressed="false">Named Collection (8)</button>
-          <button type="button" class="filter-pill" data-filter="portraits" aria-pressed="false">Portraits (11)</button>
-        </div>
-        <div class="filter-count" id="filter-result-count">Showing all 19 works</div>
-      </div>
-    </div>
-
-    <!-- ==================== NAMED WORKS SECTION ==================== -->
-    <section class="gallery-section-block" id="named-section">
+    <!-- ==================== UNIFIED GALLERY WALL (ALL 19 WORKS) ==================== -->
+    <section class="gallery-section-block" id="gallery-wall">
       <div class="container">
-        <div class="gallery-section-header">
-          <h2>Named <em>Collection</em></h2>
-          <span>08 Titled Artworks</span>
-        </div>
-        <div class="named-grid" id="named-gallery-grid">
-          <!-- Populated dynamically by app.js from GALLERY_ITEMS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== PORTRAITS SECTION (STRICTLY "PORTRAIT" ONLY) ==================== -->
-    <section class="gallery-section-block section--cream-alt" id="portraits-section">
-      <div class="container">
-        <div class="gallery-section-header">
-          <h2><em>Portraits</em></h2>
-          <span>11 Hand-Drawn Pieces</span>
-        </div>
-        <div class="portraits-masonry" id="portraits-gallery-grid">
+        <div class="gallery-masonry" id="unified-gallery-grid">
           <!-- Populated dynamically by app.js from GALLERY_ITEMS -->
         </div>
       </div>
@@ -275,7 +238,7 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
-  <script src="motion.js"></script>
+  <script src="app.js?v=2"></script>
+  <script src="motion.js?v=2"></script>
 </body>
 </html>

@@ -4,134 +4,27 @@
    ========================================================================== */
 
 // Complete catalog of all 19 drawings in assets/gallery/
-// Titles strictly match the user-provided file names.
-// Unnamed files are strictly labeled "Portrait".
+// Titled pieces keep their file-name titles; untitled pieces stay cleanly unlabeled.
 const GALLERY_ITEMS = [
-  // --- NAMED WORKS (8) ---
-  {
-    src: 'assets/gallery/Radha ji.jpeg',
-    title: 'Radha Ji',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-  {
-    src: 'assets/gallery/Bal Ganesha.jpg',
-    title: 'Bal Ganesha',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-  {
-    src: 'assets/gallery/Radha Krishna.jpg',
-    title: 'Radha Krishna',
-    named: true,
-    orientation: 'landscape',
-    objectPosition: 'center center',
-  },
-  {
-    src: 'assets/gallery/Chatrapati Shivaji.jpeg',
-    title: 'Chatrapati Shivaji',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-  {
-    src: 'assets/gallery/Panchmukhi Hanuman.jpeg',
-    title: 'Panchmukhi Hanuman',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-  {
-    src: 'assets/gallery/warli art.jpg',
-    title: 'Warli Art',
-    named: true,
-    orientation: 'landscape',
-    objectPosition: 'center center',
-  },
-  {
-    src: 'assets/gallery/Shiv.jpeg',
-    title: 'Shiv',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-  {
-    src: 'assets/gallery/Shaheed Bhagat SIngh.jpeg',
-    title: 'Shaheed Bhagat Singh',
-    named: true,
-    orientation: 'portrait',
-    objectPosition: 'center top',
-  },
-
-  // --- PORTRAITS (11 unnamed works — strictly labeled "Portrait") ---
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.37.12 PM.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM (1).jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.20 PM.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.32.43 PM.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/NoTitle.jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (1).jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (2).jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (1).jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
-  {
-    src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (2).jpeg',
-    title: 'Portrait',
-    named: false,
-    orientation: 'portrait',
-  },
+  { src: 'assets/gallery/Radha ji.jpeg', title: 'Radha Ji' },
+  { src: 'assets/gallery/Bal Ganesha.jpg', title: 'Bal Ganesha' },
+  { src: 'assets/gallery/Radha Krishna.jpg', title: 'Radha Krishna' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.37.12 PM.jpeg', title: '' },
+  { src: 'assets/gallery/Chatrapati Shivaji.jpeg', title: 'Chatrapati Shivaji' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM (1).jpeg', title: '' },
+  { src: 'assets/gallery/warli art.jpg', title: 'Warli Art' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM.jpeg', title: '' },
+  { src: 'assets/gallery/Panchmukhi Hanuman.jpeg', title: 'Panchmukhi Hanuman' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM.jpeg', title: '' },
+  { src: 'assets/gallery/Shiv.jpeg', title: 'Shiv' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.20 PM.jpeg', title: '' },
+  { src: 'assets/gallery/Shaheed Bhagat SIngh.jpeg', title: 'Shaheed Bhagat Singh' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.32.43 PM.jpeg', title: '' },
+  { src: 'assets/gallery/NoTitle.jpeg', title: '' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (1).jpeg', title: '' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (2).jpeg', title: '' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (1).jpeg', title: '' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (2).jpeg', title: '' },
 ];
 
 const ZOOM_ICON_SVG = `
@@ -214,99 +107,26 @@ function initScrollReveal() {
   targets.forEach((el) => io.observe(el));
 }
 
-/* ---- Dedicated Exhibition Gallery Renderer (gallery.html) ---- */
+/* ---- Unified Exhibition Gallery Renderer (gallery.html) ---- */
 function initGalleryPage() {
-  const namedContainer = document.getElementById('named-gallery-grid');
-  const portraitContainer = document.getElementById('portraits-gallery-grid');
-  const namedSection = document.getElementById('named-section');
-  const portraitSection = document.getElementById('portraits-section');
-  const countEl = document.getElementById('filter-result-count');
-  const pills = document.querySelectorAll('.filter-pill');
+  const container = document.getElementById('unified-gallery-grid');
+  if (!container) return;
 
-  if (!namedContainer || !portraitContainer) return;
+  container.innerHTML = GALLERY_ITEMS.map((item, idx) => {
+    const hasTitle = Boolean(item.title);
+    const label = hasTitle ? item.title : 'Artwork';
+    return `
+      <article class="gallery-tile reveal" data-lightbox-gallery="${idx}" tabindex="0" role="button" aria-label="View ${label}">
+        <div class="gallery-tile-img">
+          <img src="${encodeURI(item.src)}" alt="${label}" loading="${idx < 6 ? 'eager' : 'lazy'}">
+          <div class="art-hover-chip">${ZOOM_ICON_SVG}</div>
+        </div>
+        ${hasTitle ? `<div class="gallery-tile-caption"><h3>${item.title}</h3></div>` : ''}
+      </article>
+    `;
+  }).join('');
 
-  const namedItems = GALLERY_ITEMS.filter((item) => item.named);
-  const portraitItems = GALLERY_ITEMS.filter((item) => !item.named);
-
-  // Render Named Works
-  namedContainer.innerHTML = namedItems
-    .map((item, idx) => {
-      const globalIdx = GALLERY_ITEMS.indexOf(item);
-      const cls = item.orientation === 'landscape' ? 'art-card art-card--landscape reveal' : 'art-card reveal';
-      return `
-        <article class="${cls}" data-lightbox-gallery="${globalIdx}" tabindex="0" role="button" aria-label="View ${item.title}">
-          <div class="art-card-frame">
-            <img src="${encodeURI(item.src)}" alt="${item.title}" loading="${idx < 4 ? 'eager' : 'lazy'}" style="object-position: ${item.objectPosition || 'center'};">
-            <div class="art-hover-chip">${ZOOM_ICON_SVG}</div>
-          </div>
-          <div class="art-card-body">
-            <h3>${item.title}</h3>
-            <span class="art-card-label">Artwork</span>
-          </div>
-        </article>
-      `;
-    })
-    .join('');
-
-  // Render Unnamed Portraits — strictly just the drawing and "Portrait"
-  portraitContainer.innerHTML = portraitItems
-    .map((item) => {
-      const globalIdx = GALLERY_ITEMS.indexOf(item);
-      return `
-        <article class="portrait-tile reveal" data-lightbox-gallery="${globalIdx}" tabindex="0" role="button" aria-label="View Portrait">
-          <div class="portrait-tile-img">
-            <img src="${encodeURI(item.src)}" alt="Portrait" loading="lazy">
-            <div class="art-hover-chip">${ZOOM_ICON_SVG}</div>
-          </div>
-          <div class="portrait-tile-caption">Portrait</div>
-        </article>
-      `;
-    })
-    .join('');
-
-  // Re-observe newly created elements
   initScrollReveal();
-
-  // Filter logic
-  const applyFilter = (filter) => {
-    pills.forEach((p) => {
-      const isActive = p.dataset.filter === filter;
-      p.classList.toggle('active', isActive);
-      p.setAttribute('aria-pressed', String(isActive));
-    });
-
-    if (filter === 'all') {
-      namedSection.hidden = false;
-      portraitSection.hidden = false;
-      if (countEl) countEl.textContent = `Showing all ${GALLERY_ITEMS.length} works`;
-    } else if (filter === 'named') {
-      namedSection.hidden = false;
-      portraitSection.hidden = true;
-      if (countEl) countEl.textContent = `Showing ${namedItems.length} named works`;
-    } else if (filter === 'portraits') {
-      namedSection.hidden = true;
-      portraitSection.hidden = false;
-      if (countEl) countEl.textContent = `Showing ${portraitItems.length} portraits`;
-    }
-
-    // Ensure freshly shown items are visible
-    document.querySelectorAll('.reveal').forEach((el) => {
-      const rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight + 120) el.classList.add('visible');
-    });
-  };
-
-  pills.forEach((pill) => {
-    pill.addEventListener('click', () => applyFilter(pill.dataset.filter));
-  });
-
-  // Check URL hash or query param (e.g. gallery.html#portraits)
-  const hash = window.location.hash.replace('#', '');
-  if (hash === 'named' || hash === 'portraits') {
-    applyFilter(hash);
-  } else {
-    applyFilter('all');
-  }
 }
 
 /* ---- Universal Museum Lightbox ---- */
@@ -331,6 +151,7 @@ function initLightbox() {
     imgEl.src = item.src;
     imgEl.alt = item.title || 'Artwork';
     titleEl.textContent = item.title || '';
+    titleEl.style.display = item.title ? 'block' : 'none';
     if (item.sub) {
       subEl.textContent = item.sub;
       subEl.style.display = 'inline-block';

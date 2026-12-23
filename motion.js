@@ -239,6 +239,7 @@
       '.sample-tile',
       '.art-card',
       '.portrait-tile',
+      '.gallery-tile',
       '.gallery-hero-accent',
     ].join(',');
 

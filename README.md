@@ -7,7 +7,7 @@ A showcase website for **Artistic Sentiment — The Soul Crafters**, created for
 ## Highlights
 - **Zero-Pricing Exhibition Showcase** — Purely focused on displaying handmade art, brand vision, and eco-conscious values.
 - **Main Showcase (`index.html`)** — Features the concept board (`mainScreenfront.webp`), NEEEV business plan cover (`bg.webp`), comparison graphic (`bg2.jpeg`), brand logo (`webLogo.jpeg`), core pillars, product categories, and curated sample artworks.
-- **Full Exhibition Gallery (`gallery.html`)** — Displays all **19 handmade drawings** with category filtering (`All Works`, `Named Collection`, and `Portraits`) and a full-screen lightbox viewer with keyboard (`←` / `→` / `Esc`) and touch swipe navigation.
+- **Full Exhibition Gallery (`gallery.html`)** — Displays all **19 handmade drawings** together in one unified masonry wall (with titles on titled works and clean frameless presentation on untitled pieces) plus a full-screen lightbox viewer with keyboard (`←` / `→` / `Esc`) and touch swipe navigation.
 - **Static & Zero-Build** — Pure HTML, CSS, and vanilla JavaScript ready to open locally or host on GitHub Pages.
 
 ## Project Structure
