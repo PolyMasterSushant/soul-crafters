@@ -11,8 +11,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=La+Belle+Aurore&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
 </head>
 <body>
+
+  <!-- Opening Atelier Seal Preloader (plays once per session) -->
+  <div class="atelier-preloader" aria-hidden="true">
+    <div class="preloader-ring-wrap">
+      <svg class="preloader-ring-svg" viewBox="0 0 132 132">
+        <defs>
+          <linearGradient id="preloaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#D1B26D"/>
+            <stop offset="50%" stop-color="#8E5EC1"/>
+            <stop offset="100%" stop-color="#CCAEEB"/>
+          </linearGradient>
+        </defs>
+        <circle class="preloader-ring-track" cx="66" cy="66" r="60"/>
+        <circle class="preloader-ring-draw" cx="66" cy="66" r="60"/>
+      </svg>
+      <img class="preloader-logo" src="assets/webLogo.jpeg" alt="">
+    </div>
+    <p class="preloader-script">Not just a gift… a feeling.</p>
+  </div>
 
   <!-- Floating Glassmorphic Navigation -->
   <header class="site-header" id="top">
@@ -99,7 +119,7 @@
 
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="hero-badges">
+          <div class="hero-badges hero-anim hero-anim--1">
             <span class="eyebrow eyebrow--gold">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 6.8L22 11.4l-6.4 3.4L13 22l-2.6-7.2L4 11.4l7.4-2.6L12 2z"/></svg>
               NEEEV Exhibition · Delhi
@@ -107,17 +127,22 @@
             <span class="eyebrow">Handmade Keepsake Atelier</span>
           </div>
 
-          <p class="hero-script">Not just a gift… a feeling.</p>
+          <p class="hero-script hero-anim hero-anim--2">Not just a gift… a feeling.</p>
 
           <h1 class="display-title hero-title">
-            Turning Emotions Into <em>Timeless</em> Handmade Art
+            <span class="hero-word-mask"><span style="animation-delay:0.18s;">Turning</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.26s;">Emotions</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.34s;">Into</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.42s;"><em>Timeless</em></span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.50s;">Handmade</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.58s;">Art</span></span>
           </h1>
 
-          <p class="hero-desc">
+          <p class="hero-desc hero-anim hero-anim--4">
             Born from a simple belief that ordinary gifts fade while personal memories last forever, <strong>Artistic Sentiment — The Soul Crafters</strong> creates heartfelt custom sketches, memory-based frames, and handmade keepsakes inspired by real human stories.
           </p>
 
-          <div class="hero-cta-row">
+          <div class="hero-cta-row hero-anim hero-anim--5">
             <a href="gallery.html" class="btn btn-primary">
               View Full Gallery
               <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -125,7 +150,7 @@
             <a href="#vision" class="btn btn-ghost">Explore Our Story</a>
           </div>
 
-          <div class="hero-pillars">
+          <div class="hero-pillars hero-anim hero-anim--6">
             <span class="hero-pillar">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
               100% Handcrafted Art
@@ -139,6 +164,11 @@
               Reusable &amp; Eco-Conscious
             </span>
           </div>
+
+          <a href="#vision" class="scroll-cue hero-anim hero-anim--6" aria-label="Scroll to Our Vision">
+            <span class="scroll-cue-line"></span>
+            <span>Scroll to explore</span>
+          </a>
         </div>
 
         <!-- Hero Visual Showcase featuring mainScreenfront.webp & webLogo.jpeg -->
@@ -684,5 +714,6 @@
   </div>
 
   <script src="app.js"></script>
+  <script src="motion.js"></script>
 </body>
 </html>

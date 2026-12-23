@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=La+Belle+Aurore&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
 </head>
 <body>
 
@@ -85,7 +86,9 @@
             NEEEV Display Showcase · Delhi
           </span>
           <h1 class="display-title">
-            The Exhibition <em>Gallery</em>
+            <span class="hero-word-mask"><span style="animation-delay:0.08s;">The</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.18s;">Exhibition</span></span>
+            <span class="hero-word-mask"><span style="animation-delay:0.28s;"><em>Gallery</em></span></span>
           </h1>
           <p class="section-lead">
             Every drawing handcrafted by <strong>Artistic Sentiment — The Soul Crafters</strong>. Tap any artwork to inspect it up close inside the full-screen viewer.
@@ -273,5 +276,6 @@
   </div>
 
   <script src="app.js"></script>
+  <script src="motion.js"></script>
 </body>
 </html>
