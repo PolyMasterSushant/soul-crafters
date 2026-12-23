@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF8F3">
+  <meta name="description" content="Artistic Sentiment — The Soul Crafters. Handmade custom sketches, memory-based frames, and heartfelt keepsakes crafted with emotion for NEEEV, Delhi.">
+  <title>Artistic Sentiment — The Soul Crafters | NEEEV Exhibition Showcase</title>
+  <link rel="icon" type="image/jpeg" href="assets/webLogo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=La+Belle+Aurore&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Glassmorphic Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark" aria-label="Artistic Sentiment — The Soul Crafters Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/webLogo.jpeg" alt="Artistic Sentiment — The Soul Crafters Logo">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Artistic Sentiment</span>
+          <span class="brand-sub">The Soul Crafters</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#vision" class="nav-link">Our Vision</a>
+        <a href="#creations" class="nav-link">Creations</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="#artist" class="nav-link">Artist</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="gallery.html" class="btn btn-primary nav-cta">
+          Explore Gallery
+          <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="mobile-toggle" type="button" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-backdrop"></div>
+    <aside class="mobile-panel">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <span class="brand-name">The Soul Crafters</span>
+          <button class="drawer-close" type="button" aria-label="Close menu" style="width:40px;height:40px;border-radius:50%;border:1px solid var(--border-subtle);display:flex;align-items:center;justify-content:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <nav class="mobile-nav-list">
+          <a href="#top">Home</a>
+          <a href="#vision">Our Vision</a>
+          <a href="#creations">Creations</a>
+          <a href="#why-us">Why Us</a>
+          <a href="gallery.html">Full Gallery</a>
+          <a href="#artist">The Artist</a>
+        </nav>
+      </div>
+      <div>
+        <a href="gallery.html" class="btn btn-lav" style="width:100%;">Enter Full Gallery</a>
+        <p style="text-align:center;font-size:0.78rem;color:var(--ink-400);margin-top:14px;">NEEEV Exhibition Showcase · Delhi</p>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+      <!-- Subtle decorative botanical sprigs echoing webLogo.jpeg -->
+      <svg class="hero-ornament hero-ornament--tr" viewBox="0 0 200 260" fill="none" aria-hidden="true">
+        <path d="M180 10C140 60 110 130 60 230" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <ellipse cx="132" cy="70" rx="18" ry="8" transform="rotate(-38 132 70)" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.14"/>
+        <ellipse cx="164" cy="96" rx="18" ry="8" transform="rotate(24 164 96)" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.14"/>
+        <ellipse cx="104" cy="126" rx="20" ry="9" transform="rotate(-44 104 126)" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.12"/>
+        <ellipse cx="138" cy="152" rx="20" ry="8" transform="rotate(22 138 152)" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.12"/>
+        <ellipse cx="82" cy="186" rx="17" ry="8" transform="rotate(-40 82 186)" stroke="currentColor" stroke-width="1.2" fill="currentColor" fill-opacity="0.1"/>
+        <path d="M52 44l3 9 9 3-9 3-3 9-3-9-9-3 9-3 3-9z" fill="currentColor" opacity="0.55"/>
+      </svg>
+
+      <svg class="hero-ornament hero-ornament--bl" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M10 170C50 120 90 80 150 20" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="66" cy="118" rx="18" ry="7" transform="rotate(-65 66 118)" stroke="currentColor" stroke-width="1.1"/>
+        <ellipse cx="96" cy="110" rx="18" ry="7" transform="rotate(15 96 110)" stroke="currentColor" stroke-width="1.1"/>
+        <ellipse cx="106" cy="68" rx="16" ry="7" transform="rotate(-65 106 68)" stroke="currentColor" stroke-width="1.1"/>
+        <ellipse cx="134" cy="60" rx="16" ry="7" transform="rotate(15 134 60)" stroke="currentColor" stroke-width="1.1"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="eyebrow eyebrow--gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 6.8L22 11.4l-6.4 3.4L13 22l-2.6-7.2L4 11.4l7.4-2.6L12 2z"/></svg>
+              NEEEV Exhibition · Delhi
+            </span>
+            <span class="eyebrow">Handmade Keepsake Atelier</span>
+          </div>
+
+          <p class="hero-script">Not just a gift… a feeling.</p>
+
+          <h1 class="display-title hero-title">
+            Turning Emotions Into <em>Timeless</em> Handmade Art
+          </h1>
+
+          <p class="hero-desc">
+            Born from a simple belief that ordinary gifts fade while personal memories last forever, <strong>Artistic Sentiment — The Soul Crafters</strong> creates heartfelt custom sketches, memory-based frames, and handmade keepsakes inspired by real human stories.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="gallery.html" class="btn btn-primary">
+              View Full Gallery
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#vision" class="btn btn-ghost">Explore Our Story</a>
+          </div>
+
+          <div class="hero-pillars">
+            <span class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              100% Handcrafted Art
+            </span>
+            <span class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Memory-Inspired Designs
+            </span>
+            <span class="hero-pillar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              Reusable &amp; Eco-Conscious
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase featuring mainScreenfront.webp & webLogo.jpeg -->
+        <div class="hero-visual">
+          <div class="hero-float-seal" title="Artistic Sentiment — The Soul Crafters">
+            <img src="assets/webLogo.jpeg" alt="The Soul Crafters Emblem">
+          </div>
+
+          <div
+            class="hero-poster-card deckle"
+            role="button"
+            tabindex="0"
+            data-lightbox-single
+            data-lightbox-src="assets/mainScreenfront.webp"
+            data-lightbox-title="Artistic Sentiment — The Soul Crafters"
+            data-lightbox-sub="NEEEV Concept Board"
+            aria-label="Inspect full concept board"
+          >
+            <img src="assets/mainScreenfront.webp" alt="Artistic Sentiment — The Soul Crafters Concept Poster showing our problem, solution, products, USP, target customers, strategy, and vision">
+            <div class="hero-poster-overlay">
+              <span>Our Concept Board · Handmade Showcase</span>
+              <span class="poster-zoom-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                Tap to View
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-float-sample" data-lightbox-gallery="1" role="button" tabindex="0" aria-label="View Bal Ganesha drawing">
+            <img src="assets/gallery/Bal%20Ganesha.jpg" alt="Bal Ganesha">
+            <span>Bal Ganesha</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CRAFT MARQUEE ==================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item"><span class="marquee-dot"></span>Not just a gift… a feeling</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Custom Sketches &amp; Portraits</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Memory-Based Frames</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Made With Reusable Materials</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>NEEEV Exhibition · Delhi</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Because Every Emotion Deserves an Artful Expression</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item"><span class="marquee-dot"></span>Not just a gift… a feeling</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Custom Sketches &amp; Portraits</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Memory-Based Frames</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Made With Reusable Materials</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>NEEEV Exhibition · Delhi</span>
+          <span class="marquee-item"><span class="marquee-dot"></span>Because Every Emotion Deserves an Artful Expression</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VISION & CORE IDEAS (featuring bg.webp) ==================== -->
+    <section class="section" id="vision">
+      <div class="container">
+        <div class="vision-grid">
+          <div class="vision-art-wrap reveal">
+            <div
+              class="vision-art-card deckle"
+              role="button"
+              tabindex="0"
+              data-lightbox-single
+              data-lightbox-src="assets/bg.webp"
+              data-lightbox-title="NEEEV Business Plan Cover"
+              data-lightbox-sub="New Era of Entrepreneurial Ecosystem and Vision"
+              aria-label="Open NEEEV Business Plan cover"
+            >
+              <img src="assets/bg.webp" alt="Artistic Sentiment — The Soul Crafters Business Plan cover for NEEEV: New Era of Entrepreneurial Ecosystem and Vision">
+            </div>
+            <div class="vision-art-tag">NEEEV · Delhi</div>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <div class="section-head section-head--left">
+              <span class="eyebrow">Our Blueprint &amp; Purpose</span>
+              <h2 class="display-title">
+                A Venture Built on <em>Emotions</em> &amp; Creativity
+              </h2>
+              <p class="section-lead">
+                Presented for <strong>NEEEV — New Era of Entrepreneurial Ecosystem and Vision</strong>, every idea behind The Soul Crafters centres on turning personal stories into art you can hold.
+              </p>
+            </div>
+
+            <div class="pillars-bento">
+              <article class="pillar-card">
+                <span class="pillar-num">01</span>
+                <h3>The Problem</h3>
+                <p>Ordinary store-bought gifts often lack a deep, personal emotional connection.</p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-num">02</span>
+                <h3>Our Solution</h3>
+                <p>Personalised sketches and handcrafted gifts inspired by individual memories and emotions.</p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-num">03</span>
+                <h3>Our Products</h3>
+                <p>Custom sketches, memory-based frames, folk artwork, and handmade keepsakes.</p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-num">04</span>
+                <h3>Our U.S.P</h3>
+                <p>Every gift tells a personal story rather than simply being another generic item.</p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-num">05</span>
+                <h3>Who It’s For</h3>
+                <p>Friends, families, couples, and anyone celebrating meaningful occasions and tributes.</p>
+              </article>
+
+              <article class="pillar-card">
+                <span class="pillar-num">06</span>
+                <h3>Our Approach</h3>
+                <p>Deep personalisation, handcrafted quality, eco-conscious materials, and community storytelling.</p>
+              </article>
+
+              <article class="pillar-card pillar-card--wide">
+                <span class="pillar-num">07</span>
+                <h3>Our Vision</h3>
+                <p>To build an art-driven venture rooted in human emotion, creativity, sustainability, and lasting connections — proving that every sentiment deserves an artful expression.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CREATIONS DISPLAY (NO PRICING) ==================== -->
+    <section class="section section--cream-alt" id="creations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What We Craft</span>
+          <h2 class="display-title">
+            Our Signature <em>Creations</em>
+          </h2>
+          <p class="section-lead">
+            A display showcase of the art forms we bring to life at The Soul Crafters — crafted slowly by hand to preserve cherished stories.
+          </p>
+        </div>
+
+        <div class="creations-grid">
+          <article class="creation-card reveal">
+            <div class="creation-media frame-arch" data-lightbox-gallery="0" role="button" tabindex="0" aria-label="View Radha Ji">
+              <img src="assets/gallery/Radha%20ji.jpeg" alt="Radha Ji">
+              <span class="creation-badge">Graphite &amp; Ink</span>
+            </div>
+            <div class="creation-body">
+              <h3>Custom Sketches</h3>
+              <p>Expressive pencil, charcoal, and ink portraits drawn with patient detail — transforming quiet memories and beloved faces into timeless art.</p>
+              <div class="creation-tags">
+                <span class="creation-tag">Hand-Shaded</span>
+                <span class="creation-tag">Personal Portraits</span>
+                <span class="creation-tag">Fine Detail</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="creation-card creation-card--featured reveal reveal-delay-1">
+            <div class="creation-media frame-arch" data-lightbox-gallery="1" role="button" tabindex="0" aria-label="View Bal Ganesha">
+              <img src="assets/gallery/Bal%20Ganesha.jpg" alt="Bal Ganesha">
+              <span class="creation-badge">Signature Favourite</span>
+            </div>
+            <div class="creation-body">
+              <h3>Memory-Based Frames</h3>
+              <p>Warm colour-pencil and pastel compositions thoughtfully presented as keepsake frames — ideal for blessings, celebrations, and home sanctuaries.</p>
+              <div class="creation-tags">
+                <span class="creation-tag">Colour &amp; Pastel</span>
+                <span class="creation-tag">Story-Driven</span>
+                <span class="creation-tag">Gift-Ready Display</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="creation-card reveal reveal-delay-2">
+            <div class="creation-media frame-arch" data-lightbox-gallery="5" role="button" tabindex="0" aria-label="View Warli Art">
+              <img src="assets/gallery/warli%20art.jpg" alt="Warli Art" style="object-position: center center;">
+              <span class="creation-badge">Culture &amp; Craft</span>
+            </div>
+            <div class="creation-body">
+              <h3>Handmade Keepsakes</h3>
+              <p>Traditional folk art such as Warli and bespoke devotional creations crafted with care — celebrating heritage and mindful, reusable gifting.</p>
+              <div class="creation-tags">
+                <span class="creation-tag">Folk Heritage</span>
+                <span class="creation-tag">Eco-Conscious</span>
+                <span class="creation-tag">One of a Kind</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED TITLED WORKS PREVIEW ==================== -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Exhibition Highlights</span>
+          <h2 class="display-title">
+            Selected Works From the <em>Gallery</em>
+          </h2>
+          <p class="section-lead">
+            A curated glimpse of named artworks from our collection. Step into the full exhibition gallery to explore all 19 handcrafted pieces.
+          </p>
+        </div>
+
+        <div class="featured-samples-grid">
+          <article class="sample-tile sample-tile--span4 reveal" data-lightbox-gallery="0" role="button" tabindex="0">
+            <div class="sample-tile-img ratio-portrait">
+              <img src="assets/gallery/Radha%20ji.jpeg" alt="Radha Ji" style="object-position: center top;">
+            </div>
+            <div class="sample-tile-meta">
+              <h3>Radha Ji</h3>
+              <span>Featured</span>
+            </div>
+          </article>
+
+          <article class="sample-tile sample-tile--span4 reveal reveal-delay-1" data-lightbox-gallery="1" role="button" tabindex="0">
+            <div class="sample-tile-img ratio-portrait">
+              <img src="assets/gallery/Bal%20Ganesha.jpg" alt="Bal Ganesha" style="object-position: center top;">
+            </div>
+            <div class="sample-tile-meta">
+              <h3>Bal Ganesha</h3>
+              <span>Featured</span>
+            </div>
+          </article>
+
+          <article class="sample-tile sample-tile--span4 reveal reveal-delay-2" data-lightbox-gallery="3" role="button" tabindex="0">
+            <div class="sample-tile-img ratio-portrait">
+              <img src="assets/gallery/Chatrapati%20Shivaji.jpeg" alt="Chatrapati Shivaji" style="object-position: center top;">
+            </div>
+            <div class="sample-tile-meta">
+              <h3>Chatrapati Shivaji</h3>
+              <span>Featured</span>
+            </div>
+          </article>
+
+          <article class="sample-tile sample-tile--span6 reveal" data-lightbox-gallery="2" role="button" tabindex="0">
+            <div class="sample-tile-img ratio-landscape">
+              <img src="assets/gallery/Radha%20Krishna.jpg" alt="Radha Krishna">
+            </div>
+            <div class="sample-tile-meta">
+              <h3>Radha Krishna</h3>
+              <span>Featured</span>
+            </div>
+          </article>
+
+          <article class="sample-tile sample-tile--span6 reveal reveal-delay-1" data-lightbox-gallery="5" role="button" tabindex="0">
+            <div class="sample-tile-img ratio-landscape">
+              <img src="assets/gallery/warli%20art.jpg" alt="Warli Art">
+            </div>
+            <div class="sample-tile-meta">
+              <h3>Warli Art</h3>
+              <span>Featured</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-cta-center reveal">
+          <a href="gallery.html" class="btn btn-lav">
+            Explore All 19 Drawings in Full Gallery
+            <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY US / COMPARISON (featuring bg2.jpeg) ==================== -->
+    <section class="section section--dark" id="why-us">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow--dark">Why Artistic Sentiment</span>
+          <h2 class="display-title display-title--light">
+            More Than a Gift — It’s a <em>Memory</em>
+          </h2>
+          <p class="section-lead section-lead--light">
+            Mass-produced shelves offer products. We craft heartfelt stories using reusable, eco-conscious materials made to be treasured for years.
+          </p>
+        </div>
+
+        <div class="why-layout">
+          <div
+            class="why-visual deckle-dark reveal"
+            role="button"
+            tabindex="0"
+            data-lightbox-single
+            data-lightbox-src="assets/bg2.jpeg"
+            data-lightbox-title="Normal Shops vs Artistic Sentiment by NEEV"
+            data-lightbox-sub="More than a gift — it's a memory!"
+            aria-label="Enlarge comparison graphic"
+          >
+            <img src="assets/bg2.jpeg" alt="Comparison between Normal Shops and Artistic Sentiment by NEEV: custom designs, reusable materials, handcrafted with love, eco-conscious creations, meaningful keepsakes">
+          </div>
+
+          <div class="why-points reveal reveal-delay-1">
+            <div class="why-point">
+              <div class="why-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+              </div>
+              <div>
+                <h4>Custom Designs From Your Story</h4>
+                <p>Every piece starts with a real person, moment, or sentiment — never a template.</p>
+              </div>
+            </div>
+
+            <div class="why-point">
+              <div class="why-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5M11 19h8.2a1.8 1.8 0 0 0 1.56-.89 1.77 1.77 0 0 0 0-1.78L17.5 10.5M9.5 5.5 11.4 2.2a1.8 1.8 0 0 1 3.12 0L17.5 7.5"/></svg>
+              </div>
+              <div>
+                <h4>Made With Reusable Materials</h4>
+                <p>Mindful material choices that reduce waste while elevating handmade charm.</p>
+              </div>
+            </div>
+
+            <div class="why-point">
+              <div class="why-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <h4>Handcrafted With Love</h4>
+                <p>Every stroke, shade, and finishing detail is thoughtfully completed by hand.</p>
+              </div>
+            </div>
+
+            <div class="why-point">
+              <div class="why-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+              </div>
+              <div>
+                <h4>Eco-Conscious Creations</h4>
+                <p>Designed to celebrate both the people we love and the planet we share.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOW A MEMORY BECOMES ART ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Our Craft Process</span>
+          <h2 class="display-title">
+            How a Memory Becomes <em>Art</em>
+          </h2>
+          <p class="section-lead">
+            A gentle, deliberate three-step journey from a cherished idea to a handmade keepsake.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-top">
+              <span class="step-index">01</span>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-5L5 19"/></svg>
+              </div>
+            </div>
+            <h3>Share the Story</h3>
+            <p>Every artwork begins with a favourite photograph, a spiritual symbol, or a personal memory that deserves to live beyond a screen.</p>
+          </article>
+
+          <article class="step-card reveal reveal-delay-1">
+            <div class="step-top">
+              <span class="step-index">02</span>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+              </div>
+            </div>
+            <h3>Drawn Slowly by Hand</h3>
+            <p>Using graphite, ink, colour pencil, pastel, or traditional folk brushwork, each expression is layered patiently with heart and focus.</p>
+          </article>
+
+          <article class="step-card reveal reveal-delay-2">
+            <div class="step-top">
+              <span class="step-index">03</span>
+              <div class="step-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              </div>
+            </div>
+            <h3>Framed as a Keepsake</h3>
+            <p>Finished thoughtfully with reusable, eco-conscious touches — creating a meaningful gift that stays close for a lifetime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== THE ARTIST BEHIND THE ATELIER ==================== -->
+    <section class="section section--cream-alt" id="artist">
+      <div class="container artist-grid">
+        <div class="artist-media-wrap reveal">
+          <div class="artist-arch frame-arch deckle" data-lightbox-gallery="4" role="button" tabindex="0" aria-label="View Panchmukhi Hanuman">
+            <img src="assets/gallery/Panchmukhi%20Hanuman.jpeg" alt="Panchmukhi Hanuman">
+          </div>
+          <div class="artist-logo-badge">
+            <img src="assets/webLogo.jpeg" alt="Artistic Sentiment — The Soul Crafters logo">
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <span class="eyebrow" style="margin-bottom:16px;">The Hands Behind the Art</span>
+          <h2 class="display-title" style="font-size:clamp(2.3rem,4vw,3.5rem);margin-bottom:18px;">
+            Sketchbook Stories by <em>Arpita</em>
+          </h2>
+          <p class="section-lead" style="margin-bottom:16px;">
+            What began as a quiet love for sketching has grown into <strong>Artistic Sentiment — The Soul Crafters</strong>, a heartfelt creative showcase bringing devotion, portraits, heritage folk art, and personal memories to paper.
+          </p>
+          <p class="section-lead">
+            From delicate graphite shading to vibrant colour pencil and traditional Warli storytelling, every single stroke is made to be felt — not rushed.
+          </p>
+
+          <blockquote class="artist-quote">
+            “Because every emotion deserves an artful expression.”
+          </blockquote>
+
+          <div class="artist-signature">Arpita</div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="gallery.html" class="btn btn-primary">
+              Browse Full Gallery
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://instagram.com/sketchbookstoriesbyarpita" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              @sketchbookstoriesbyarpita
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLOSING EXHIBITION CTA ==================== -->
+    <section class="section--dark cta-band">
+      <div class="container reveal">
+        <span class="eyebrow eyebrow--dark">NEEEV Competition Showcase · Delhi</span>
+        <h2 class="display-title display-title--light">
+          Step Inside Our Complete <em>Exhibition Gallery</em>
+        </h2>
+        <p>
+          Explore every titled artwork — from Bal Ganesha and Radha Ji to Warli Art and Shaheed Bhagat Singh — alongside our full wall of handcrafted portraits.
+        </p>
+        <div class="cta-actions">
+          <a href="gallery.html" class="btn btn-lav">
+            Open Full Gallery (19 Works)
+            <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="gallery.html#named" class="btn btn-ghost-light">View Named Collection</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer" id="connect">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/webLogo.jpeg" alt="Artistic Sentiment — The Soul Crafters Logo">
+            <div>
+              <h3>Artistic Sentiment</h3>
+              <span>The Soul Crafters</span>
+            </div>
+          </div>
+          <p class="footer-about">
+            Not just a gift… a feeling. Handcrafted custom sketches, memory-based frames, and heartfelt keepsakes showcased for NEEEV — New Era of Entrepreneurial Ecosystem and Vision, Delhi.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#vision">Our Vision &amp; NEEEV</a></li>
+            <li><a href="#creations">Signature Creations</a></li>
+            <li><a href="#why-us">Why Artistic Sentiment</a></li>
+            <li><a href="gallery.html">Full Exhibition Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect With Us</h4>
+          <div class="footer-contact">
+            <a class="footer-contact-item" href="tel:+919910284902">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 99102 84902
+            </a>
+            <a class="footer-contact-item" href="tel:+919560057709">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 95600 57709
+            </a>
+            <a class="footer-contact-item" href="https://instagram.com/sketchbookstoriesbyarpita" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              @sketchbookstoriesbyarpita
+            </a>
+            <a class="footer-contact-item" href="mailto:orders@thesoulcrafters.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              orders@thesoulcrafters.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Artistic Sentiment · The Soul Crafters · Sketchbook Stories by Arpita</span>
+        <span>Product Showcase for NEEEV Exhibition, Delhi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX VIEWER ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Artwork Viewer">
+    <div class="lightbox-backdrop"></div>
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Next artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+
+    <div class="lightbox-dialog">
+      <div class="lightbox-frame">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-meta">
+        <h3 id="lightbox-title"></h3>
+        <span id="lightbox-sub"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
