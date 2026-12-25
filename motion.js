@@ -17,6 +17,7 @@
       initTiltCards();
       initKineticBrushUnderlines();
       initCountUp();
+      initHeroAutoDeck();
       if (!isTouch) {
         initMagneticButtons();
       }
@@ -408,5 +409,98 @@
     });
 
     mo.observe(img, { attributes: true, attributeFilter: ['src'] });
+  }
+
+  /* ---- 12. Hero Floating Auto-Slide Polaroid Deck ---- */
+  function initHeroAutoDeck() {
+    const deck = document.getElementById('hero-auto-deck');
+    if (!deck || typeof GALLERY_ITEMS === 'undefined') return;
+
+    const stage = deck.querySelector('.hero-slide-stage');
+    const caption = deck.querySelector('.hero-slide-caption');
+    const progress = deck.querySelector('.hero-slide-progress');
+    if (!stage || !caption) return;
+
+    // Showcase titled artworks starting with Bal Ganesha (index 1)
+    const slides = GALLERY_ITEMS.map((item, idx) => ({ ...item, idx }))
+      .filter((item) => Boolean(item.title));
+    if (slides.length < 2) return;
+
+    const startAt = Math.max(0, slides.findIndex((s) => s.title === 'Bal Ganesha'));
+    let current = startAt;
+    let activeImg = stage.querySelector('.hero-slide-img.is-active');
+    let timerId = null;
+    let paused = false;
+    const INTERVAL = 3400;
+
+    // Preload slide images for silky-smooth zero-flash transitions
+    slides.forEach((s) => {
+      const preload = new Image();
+      preload.src = encodeURI(s.src);
+    });
+
+    const restartProgress = () => {
+      if (!progress) return;
+      progress.classList.remove('is-running');
+      void progress.offsetWidth;
+      progress.classList.add('is-running');
+    };
+
+    const showNext = () => {
+      if (paused || document.hidden) return;
+      current = (current + 1) % slides.length;
+      const next = slides[current];
+
+      // Create incoming slide layer
+      const incoming = document.createElement('img');
+      incoming.className = 'hero-slide-img';
+      incoming.src = encodeURI(next.src);
+      incoming.alt = next.title;
+      stage.insertBefore(incoming, progress || null);
+
+      // Update lightbox target so clicking always opens the displayed artwork
+      deck.dataset.lightboxGallery = String(next.idx);
+      deck.setAttribute('aria-label', `View ${next.title} drawing`);
+
+      // Trigger smooth slide transition on next frame
+      requestAnimationFrame(() => {
+        if (activeImg) {
+          activeImg.classList.remove('is-active');
+          activeImg.classList.add('is-exit');
+          const old = activeImg;
+          setTimeout(() => old.remove(), 900);
+        }
+        incoming.classList.add('is-active');
+        activeImg = incoming;
+      });
+
+      // Softly swap caption text
+      caption.classList.add('is-swapping');
+      setTimeout(() => {
+        caption.textContent = next.title;
+        caption.classList.remove('is-swapping');
+      }, 220);
+
+      restartProgress();
+    };
+
+    const startLoop = () => {
+      if (timerId) clearInterval(timerId);
+      restartProgress();
+      timerId = setInterval(showNext, INTERVAL);
+    };
+
+    deck.addEventListener('mouseenter', () => {
+      paused = true;
+    });
+    deck.addEventListener('mouseleave', () => {
+      paused = false;
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && !paused) restartProgress();
+    });
+
+    startLoop();
   }
 })();
