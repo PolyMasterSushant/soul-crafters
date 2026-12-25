@@ -3,28 +3,36 @@
    Shared Data, Gallery Renderer, Lightbox & Motion Controllers
    ========================================================================== */
 
-// Complete catalog of all 19 drawings in assets/gallery/
+// Complete catalog of all 25 drawings in assets/gallery/
 // Titled pieces keep their file-name titles; untitled pieces stay cleanly unlabeled.
+// Prices (INR ₹) and packageKey are used ONLY on order.html — gallery.html stays completely price-free.
 const GALLERY_ITEMS = [
-  { src: 'assets/gallery/Radha ji.jpeg', title: 'Radha Ji' },
-  { src: 'assets/gallery/Bal Ganesha.jpg', title: 'Bal Ganesha' },
-  { src: 'assets/gallery/Radha Krishna.jpg', title: 'Radha Krishna' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.37.12 PM.jpeg', title: '' },
-  { src: 'assets/gallery/Chatrapati Shivaji.jpeg', title: 'Chatrapati Shivaji' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM (1).jpeg', title: '' },
-  { src: 'assets/gallery/warli art.jpg', title: 'Warli Art' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM.jpeg', title: '' },
-  { src: 'assets/gallery/Panchmukhi Hanuman.jpeg', title: 'Panchmukhi Hanuman' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM.jpeg', title: '' },
-  { src: 'assets/gallery/Shiv.jpeg', title: 'Shiv' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.20 PM.jpeg', title: '' },
-  { src: 'assets/gallery/Shaheed Bhagat SIngh.jpeg', title: 'Shaheed Bhagat Singh' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.32.43 PM.jpeg', title: '' },
-  { src: 'assets/gallery/NoTitle.jpeg', title: '' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (1).jpeg', title: '' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (2).jpeg', title: '' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (1).jpeg', title: '' },
-  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (2).jpeg', title: '' },
+  { src: 'assets/gallery/Radha ji.jpeg', title: 'Radha Ji', price: 699, pkg: 'graphite' },
+  { src: 'assets/gallery/Bal Ganesha.jpg', title: 'Bal Ganesha', price: 899, pkg: 'colour' },
+  { src: 'assets/gallery/Radha Krishna.jpg', title: 'Radha Krishna', price: 999, pkg: 'colour' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.37.12 PM.jpeg', title: '', price: 649, pkg: 'graphite' },
+  { src: 'assets/gallery/Chatrapati Shivaji.jpeg', title: 'Chatrapati Shivaji', price: 649, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM (1).jpeg', title: '', price: 699, pkg: 'graphite' },
+  { src: 'assets/gallery/warli art.jpg', title: 'Warli Art', price: 799, pkg: 'colour' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.17 PM.jpeg', title: '', price: 899, pkg: 'colour' },
+  { src: 'assets/gallery/Panchmukhi Hanuman.jpeg', title: 'Panchmukhi Hanuman', price: 699, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM.jpeg', title: '', price: 649, pkg: 'graphite' },
+  { src: 'assets/gallery/Shiv.jpeg', title: 'Shiv', price: 599, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.20 PM.jpeg', title: '', price: 499, pkg: 'graphite' },
+  { src: 'assets/gallery/Shaheed Bhagat SIngh.jpeg', title: 'Shaheed Bhagat Singh', price: 549, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.32.43 PM.jpeg', title: '', price: 749, pkg: 'colour' },
+  { src: 'assets/gallery/NoTitle.jpeg', title: '', price: 399, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (1).jpeg', title: '', price: 499, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.19 PM (2).jpeg', title: '', price: 499, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (1).jpeg', title: '', price: 499, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-23 at 9.31.18 PM (2).jpeg', title: '', price: 499, pkg: 'graphite' },
+  // 6 Newly Added Drawings
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.06 PM.jpeg', title: '', price: 549, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.07 PM.jpeg', title: '', price: 549, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.07 PM (1).jpeg', title: '', price: 599, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.07 PM (2).jpeg', title: '', price: 499, pkg: 'graphite' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.08 PM.jpeg', title: '', price: 649, pkg: 'colour' },
+  { src: 'assets/gallery/WhatsApp Image 2026-12-25 at 2.00.08 PM (1).jpeg', title: '', price: 549, pkg: 'graphite' },
 ];
 
 const ZOOM_ICON_SVG = `

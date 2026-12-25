@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF8F3">
+  <meta name="description" content="Place a custom handmade portrait order with Artistic Sentiment — The Soul Crafters. Choose your medium, size, subjects, upload a reference photo, and browse all portraits with prices.">
+  <title>Place an Order — Artistic Sentiment | The Soul Crafters</title>
+  <link rel="icon" type="image/jpeg" href="assets/webLogo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=La+Belle+Aurore&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="animations.css?v=3">
+  <link rel="stylesheet" href="order.css?v=3">
+</head>
+<body>
+
+  <!-- Floating Glassmorphic Navigation -->
+  <header class="site-header solid">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark" aria-label="Artistic Sentiment — The Soul Crafters Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/webLogo.jpeg" alt="Artistic Sentiment — The Soul Crafters Logo">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Artistic Sentiment</span>
+          <span class="brand-sub">The Soul Crafters</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#vision" class="nav-link">Our Vision</a>
+        <a href="index.html#creations" class="nav-link">Creations</a>
+        <a href="index.html#why-us" class="nav-link">Why Us</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="order.html" class="nav-link active">Place an Order</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#priced-collection" class="btn btn-primary nav-cta">
+          Browse Prices
+          <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <button class="mobile-toggle" type="button" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-backdrop"></div>
+    <aside class="mobile-panel">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <span class="brand-name">The Soul Crafters</span>
+          <button class="drawer-close" type="button" aria-label="Close menu" style="width:40px;height:40px;border-radius:50%;border:1px solid var(--border-subtle);display:flex;align-items:center;justify-content:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <nav class="mobile-nav-list">
+          <a href="index.html">Home</a>
+          <a href="index.html#vision">Our Vision</a>
+          <a href="index.html#creations">Creations</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="order.html">Place an Order</a>
+          <a href="#priced-collection">Portraits &amp; Prices</a>
+        </nav>
+      </div>
+      <div>
+        <a href="#order-configurator" class="btn btn-lav" style="width:100%;">Start Custom Order</a>
+        <p style="text-align:center;font-size:0.78rem;color:var(--ink-400);margin-top:14px;">Artistic Sentiment · Delhi</p>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ==================== ORDER HERO ==================== -->
+    <section class="order-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--gold">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 6.8L22 11.4l-6.4 3.4L13 22l-2.6-7.2L4 11.4l7.4-2.6L12 2z"/></svg>
+          Custom Commissions
+        </span>
+        <h1 class="display-title">
+          <span class="hero-word-mask"><span style="animation-delay:0.08s;">Place</span></span>
+          <span class="hero-word-mask"><span style="animation-delay:0.16s;">an</span></span>
+          <span class="hero-word-mask"><span style="animation-delay:0.24s;"><em>Order</em></span></span>
+        </h1>
+        <p class="section-lead">
+          Configure your bespoke handmade portrait — choose your medium, size, subjects, upload a reference photo, and tell us every special detail. Below, browse all 25 portraits with prices.
+        </p>
+        <div class="order-note-banner">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          No online payment is charged here — get an instant order code &amp; confirm directly on WhatsApp.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CUSTOM ORDER CONFIGURATOR ==================== -->
+    <section class="order-section" id="order-configurator" style="scroll-margin-top:var(--nav-h);">
+      <div class="container">
+        <form id="custom-order-form" class="order-layout" novalidate>
+          <!-- Left: Interactive Configuration Steps -->
+          <div class="order-form-col">
+
+            <!-- Step 1: Package / Medium -->
+            <div class="order-card reveal">
+              <div class="order-step-head">
+                <span class="order-step-badge">1</span>
+                <div>
+                  <h2>Choose Your Medium</h2>
+                  <p>Select the style that best captures your cherished memory.</p>
+                </div>
+              </div>
+
+              <div class="pkg-grid" role="group" aria-label="Portrait packages">
+                <button type="button" class="pkg-option" data-pkg="graphite" aria-pressed="false">
+                  <span class="pkg-tag">Classic</span>
+                  <div class="pkg-price">₹499</div>
+                  <div class="pkg-name">Classic Graphite &amp; Charcoal</div>
+                  <div class="pkg-eta">3–5 Business Days</div>
+                  <ul class="pkg-features">
+                    <li>Handmade graphite &amp; charcoal sketch</li>
+                    <li>Archival heavyweight paper</li>
+                    <li>Optional digital scan preview</li>
+                    <li>Gift wrap with ribbon</li>
+                  </ul>
+                </button>
+
+                <button type="button" class="pkg-option active" data-pkg="colour" aria-pressed="true">
+                  <span class="pkg-tag pkg-tag--lav">Most Loved</span>
+                  <div class="pkg-price">₹999</div>
+                  <div class="pkg-name">Luminous Colour Portrait</div>
+                  <div class="pkg-eta">5–7 Business Days</div>
+                  <ul class="pkg-features">
+                    <li>Colour pencil, pastel &amp; watercolour</li>
+                    <li>Rich shading &amp; expressive highlights</li>
+                    <li>Protective archival coating</li>
+                    <li>Personalised dedication card</li>
+                  </ul>
+                </button>
+
+                <button type="button" class="pkg-option" data-pkg="framed" aria-pressed="false">
+                  <span class="pkg-tag">Heirloom</span>
+                  <div class="pkg-price">₹1,499</div>
+                  <div class="pkg-name">Heirloom Framed Edition</div>
+                  <div class="pkg-eta">7–10 Business Days</div>
+                  <ul class="pkg-features">
+                    <li>Heavy textured art paper or canvas</li>
+                    <li>Floating frame (Teak/Charcoal/Gold)</li>
+                    <li>Hand-finished for longevity</li>
+                    <li>Ready-to-hang keepsake gift</li>
+                  </ul>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Size, Subjects & Frame -->
+            <div class="order-card reveal">
+              <div class="order-step-head">
+                <span class="order-step-badge">2</span>
+                <div>
+                  <h2>Size, Subjects &amp; Framing</h2>
+                  <p>Tailor the dimensions and presentation of your artwork.</p>
+                </div>
+              </div>
+
+              <div class="config-group">
+                <div class="config-label">Dimensions <span>Choose paper or frame size</span></div>
+                <div class="option-pills" role="group" aria-label="Artwork size">
+                  <button type="button" class="opt-pill active" data-size="A4">A4 (8×12") <small>Included</small></button>
+                  <button type="button" class="opt-pill" data-size="A3">A3 (12×16") <small>+₹300</small></button>
+                  <button type="button" class="opt-pill" data-size="16x20">16×20" <small>+₹600</small></button>
+                </div>
+              </div>
+
+              <div class="config-group">
+                <div class="config-label">Number of Subjects <span>People / deities / pets</span></div>
+                <div class="option-pills" role="group" aria-label="Number of subjects">
+                  <button type="button" class="opt-pill active" data-subjects="1">1 Subject <small>Included</small></button>
+                  <button type="button" class="opt-pill" data-subjects="2">2 Subjects <small>+₹250</small></button>
+                  <button type="button" class="opt-pill" data-subjects="3">3 Subjects <small>+₹500</small></button>
+                  <button type="button" class="opt-pill" data-subjects="4">4+ Subjects <small>+₹750</small></button>
+                </div>
+              </div>
+
+              <div class="config-group" id="frame-addon-wrap">
+                <label class="addon-toggle" for="addon-frame-check" style="width:100%;">
+                  <div style="display:flex;align-items:center;gap:12px;">
+                    <input type="checkbox" id="addon-frame-check">
+                    <div class="addon-copy">
+                      <strong>Add Protective Keepsake Frame</strong>
+                      <span>Ready-to-hang wooden frame crafted for display</span>
+                    </div>
+                  </div>
+                  <span class="addon-price">+₹350</span>
+                </label>
+              </div>
+
+              <div class="config-group" id="frame-finish-wrap" style="display:none;">
+                <div class="config-label">Frame Finish <span>Select wood tone</span></div>
+                <div class="option-pills" role="group" aria-label="Frame finish">
+                  <button type="button" class="opt-pill active" data-frame="Teak Wood">
+                    <span class="frame-swatch" style="background:#8E613A;"></span>Teak Wood
+                  </button>
+                  <button type="button" class="opt-pill" data-frame="Matte Charcoal">
+                    <span class="frame-swatch" style="background:#2B262D;"></span>Matte Charcoal
+                  </button>
+                  <button type="button" class="opt-pill" data-frame="Antique Gold">
+                    <span class="frame-swatch" style="background:#C9A45C;"></span>Antique Gold
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Reference Photo Upload -->
+            <div class="order-card reveal">
+              <div class="order-step-head">
+                <span class="order-step-badge">3</span>
+                <div>
+                  <h2>Upload Reference Photograph</h2>
+                  <p>Preview your photo right here before sharing your order with us.</p>
+                </div>
+              </div>
+
+              <div class="inspiration-chip" id="inspiration-chip">
+                <img id="inspiration-chip-img" src="" alt="Selected artwork inspiration">
+                <div class="inspiration-chip-info">
+                  <strong id="inspiration-chip-title"></strong>
+                  Style inspiration attached from the collection below.
+                </div>
+                <button type="button" class="btn-remove-sm" id="clear-inspiration">Remove</button>
+              </div>
+
+              <div class="dropzone" id="photo-dropzone" role="button" tabindex="0" aria-label="Upload reference photograph">
+                <input type="file" id="photo-input" accept="image/*">
+                <div class="dropzone-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+                </div>
+                <strong>Drag &amp; drop your photo here, or click to browse</strong>
+                <p>JPG, PNG or WEBP · Preview stays private on your device</p>
+              </div>
+
+              <div class="upload-preview" id="upload-preview">
+                <img id="upload-preview-img" src="" alt="Uploaded preview">
+                <div class="upload-preview-meta">
+                  <strong id="upload-preview-name"></strong>
+                  <span id="upload-preview-size"></span>
+                </div>
+                <button type="button" class="btn-remove-sm" id="remove-photo-btn">Remove</button>
+              </div>
+            </div>
+
+            <!-- Step 4: Requirements & Gifting Details -->
+            <div class="order-card reveal">
+              <div class="order-step-head">
+                <span class="order-step-badge">4</span>
+                <div>
+                  <h2>Requirements &amp; Gifting Details</h2>
+                  <p>Share your vision, special requests, and how to reach you.</p>
+                </div>
+              </div>
+
+              <div class="field-grid">
+                <div class="field">
+                  <label for="customer-name">Full Name *</label>
+                  <input type="text" id="customer-name" required placeholder="Your full name">
+                </div>
+                <div class="field">
+                  <label for="customer-phone">Phone / WhatsApp *</label>
+                  <input type="tel" id="customer-phone" required placeholder="+91 98765 43210">
+                </div>
+                <div class="field">
+                  <label for="customer-email">Email (Optional)</label>
+                  <input type="email" id="customer-email" placeholder="you@example.com">
+                </div>
+                <div class="field">
+                  <label for="customer-occasion">Occasion</label>
+                  <select id="customer-occasion">
+                    <option value="Birthday Gift">Birthday Gift</option>
+                    <option value="Anniversary / Couple">Anniversary / Couple</option>
+                    <option value="Wedding Keepsake">Wedding Keepsake</option>
+                    <option value="Memorial Tribute">Memorial Tribute</option>
+                    <option value="Devotional / Spiritual">Devotional / Spiritual</option>
+                    <option value="Just Because">Just Because</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="customer-requirements">Special Requirements</label>
+                  <textarea id="customer-requirements" placeholder="Merge two photos, change background, add a quote/halo, preferred colours, deadline date..."></textarea>
+                </div>
+                <div class="field field--full">
+                  <label for="customer-giftnote">Personal Gift Note (Optional)</label>
+                  <textarea id="customer-giftnote" placeholder="Write a heartfelt message to include on your handmade gift card..." style="min-height:76px;"></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Sticky Live Order Summary -->
+          <aside class="order-summary-card" aria-label="Order Summary">
+            <div class="summary-eyebrow">Live Estimate</div>
+            <h3>Order Summary</h3>
+
+            <div class="summary-rows">
+              <div class="summary-row"><span>Medium</span><strong id="sum-pkg">Luminous Colour Portrait</strong></div>
+              <div class="summary-row"><span>Size</span><strong id="sum-size">A4 (8×12")</strong></div>
+              <div class="summary-row"><span>Subjects</span><strong id="sum-subjects">1 Subject</strong></div>
+              <div class="summary-row"><span>Framing</span><strong id="sum-frame">Unframed</strong></div>
+              <div class="summary-row"><span>Ref Photo</span><strong id="sum-photo">Not uploaded yet</strong></div>
+              <div class="summary-row"><span>Inspiration</span><strong id="sum-inspiration">None</strong></div>
+            </div>
+
+            <div class="summary-total">
+              <span>Estimated Total</span>
+              <strong id="sum-total">₹999</strong>
+            </div>
+            <p class="summary-eta" id="sum-eta">Estimated dispatch: 5–7 Business Days</p>
+
+            <button type="submit" class="btn btn-lav summary-submit">
+              Submit Custom Order
+              <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <p class="summary-disclaimer">
+              Demo order form — no money is charged online. You'll receive a unique order code to confirm directly with Arpita on WhatsApp.
+            </p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== ALL PORTRAITS WITH PRICES ==================== -->
+    <section class="priced-section" id="priced-collection" style="scroll-margin-top:var(--nav-h);">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">All 25 Handcrafted Works</span>
+          <h2 class="display-title">
+            Portraits &amp; <em>Prices</em>
+          </h2>
+          <p class="section-lead">
+            Tap any artwork to view it full-screen, or click <strong>Order Similar</strong> to load its style right into the custom order form above.
+          </p>
+        </div>
+
+        <div class="priced-grid" id="priced-portraits-grid">
+          <!-- Populated dynamically by order.js from GALLERY_ITEMS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/webLogo.jpeg" alt="Artistic Sentiment — The Soul Crafters Logo">
+            <div>
+              <h3>Artistic Sentiment</h3>
+              <span>The Soul Crafters</span>
+            </div>
+          </div>
+          <p class="footer-about">
+            Not just a gift… a feeling. Handcrafted custom sketches, memory-based frames, and heartfelt keepsakes showcased for NEEEV, Delhi.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Showcase</a></li>
+            <li><a href="index.html#vision">Our Vision &amp; NEEEV</a></li>
+            <li><a href="index.html#creations">Signature Creations</a></li>
+            <li><a href="gallery.html">Exhibition Gallery</a></li>
+            <li><a href="order.html">Place an Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect With Us</h4>
+          <div class="footer-contact">
+            <a class="footer-contact-item" href="tel:+919910284902">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 99102 84902
+            </a>
+            <a class="footer-contact-item" href="tel:+919560057709">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 95600 57709
+            </a>
+            <a class="footer-contact-item" href="https://instagram.com/sketchbookstoriesbyarpita" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              @sketchbookstoriesbyarpita
+            </a>
+            <a class="footer-contact-item" href="mailto:orders@thesoulcrafters.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              orders@thesoulcrafters.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Artistic Sentiment · The Soul Crafters · Sketchbook Stories by Arpita</span>
+        <span>Custom Order Studio · Delhi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== ORDER CONFIRMATION MODAL ==================== -->
+  <div class="confirm-modal" id="confirm-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Order Confirmation">
+    <div class="confirm-backdrop"></div>
+    <div class="confirm-card">
+      <div class="confirm-check">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h2 class="display-title" style="font-size:2.1rem;">Order Request Ready!</h2>
+      <p style="font-size:0.88rem;color:var(--ink-600);margin-top:6px;">
+        Your custom commission code has been generated. Send it on WhatsApp to finalize your portrait and share your reference photo.
+      </p>
+      <div class="confirm-code" id="confirm-code">SC-0000</div>
+      <div class="confirm-summary-box" id="confirm-summary-box"></div>
+      <div class="confirm-actions">
+        <a href="#" id="confirm-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-lav">
+          Send on WhatsApp
+        </a>
+        <button type="button" id="confirm-close-btn" class="btn btn-ghost">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX VIEWER ==================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Artwork Viewer">
+    <div class="lightbox-backdrop"></div>
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Next artwork">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+
+    <div class="lightbox-dialog">
+      <div class="lightbox-frame">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-meta">
+        <h3 id="lightbox-title"></h3>
+        <span id="lightbox-sub"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=3"></script>
+  <script src="order.js?v=3"></script>
+  <script src="motion.js?v=3"></script>
+</body>
+</html>

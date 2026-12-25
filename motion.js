@@ -240,6 +240,7 @@
       '.art-card',
       '.portrait-tile',
       '.gallery-tile',
+      '.priced-card',
       '.gallery-hero-accent',
     ].join(',');
 
